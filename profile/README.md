@@ -135,7 +135,7 @@ Special: there are sometimes asterisks after the name. This is for quick classif
 - <a href=https://github.com/Plutonium-X/1D_NPC_Horace>Horace</a> the overcheated skeleton warrior.**
 - <a href=https://github.com/Plutonium-X/1D_NPC_Larsha>Larsha</a> the archer dryad.***
  
-## <ins>Battle arena mods : </ins>
+## <ins>Battle arena mod : </ins>
 - <a href=https://github.com/Plutonium-X/FIGHT_Tomoyo>Tomoyo and the Underground City</a>: a run where you'll face thousands of enemies, not for xp but for over-cheated items.** 
 
 ## <ins>Gameplay mods : </ins> 
