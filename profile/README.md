@@ -77,7 +77,8 @@ Spécial : il y a parfois des astérisque après le nom. C'est pour un classemen
 ## <ins>Des mods de quête : </ins>
 - <a href=https://github.com/Plutonium-X/QUETE_KALAH>Kalah</a> : améliore la quête du cirque.
 - <a href=https://github.com/Plutonium-X/QUETE_WISH>Un souhait inhabituel</a> : une nouvelle quête accessible via le sort Souhait limité.
-- <a href=https://github.com/Plutonium-X/Melting-Tavern>Taverne du Creuset</a> : une nouvelle quête à Francmarché.
+- <a href=https://github.com/Plutonium-X/Melting-Tavern>Taverne du Creuset</a> : une nouvelle taverne à Francmarché.
+- <a href=https://github.com/Plutonium-X/QUETE_Keyaki>L'académie Keyaki</a> : une académie sur la Promenade de Waukyne.
 - <a href=https://github.com/Plutonium-X/IronModder10_Kulyok>La ruse la plus vieille du monde, version Kulyok</a> : une des variations du Iron Modder 10
 - <a href=https://github.com/Plutonium-X/IronModder10_Ding0>La ruse la plus vieille du monde, version SimDing0</a> : une autre variation du Iron Modder 10
 - <a href=https://github.com/Plutonium-X/QUEST_Anegh>Les contes d'Anegh</a> : une quête qui vous enverra affronter une horde de monstres.
